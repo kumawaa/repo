@@ -15,11 +15,12 @@
 
 export const PROFILE = {
   id: 'me',                          // the centre node + the `me` command
-  name: 'YOUR NAME',                 // shown in the top bar
-  tagline: 'PLACEHOLDER — one line about what you do.',
+  name: 'Kuma Ho',                 // shown in the top bar
+  tagline: 'Trolling around like an idiot.',
   body: [
-    'PLACEHOLDER — a sentence or two that shows when someone clicks the centre node.',
-    'Type `help` to see every command, or click any node in the graph.',
+    'Aspiring student who likes to code and solve my problems.',
+    'I vibecoded this website and learnt nothing.',
+    'Currently trying to automate gameplay. Might do machine learning on pokemon soon',
   ],
 };
 
@@ -30,8 +31,7 @@ export const CONTENT = {
     label: 'about',
     description: 'who I am',
     body: [
-      'PLACEHOLDER — first paragraph. Who you are, what you study or build.',
-      'PLACEHOLDER — second paragraph. What you care about, what you are looking for.',
+      'My name\' Kuma. I like to see things I built work. ',
     ],
   },
 
@@ -39,13 +39,11 @@ export const CONTENT = {
     label: 'interests',
     description: 'what I spend time on',
     body: [
-      'PLACEHOLDER — a line framing the list below.',
+      '',
     ],
     list: [
-      'PLACEHOLDER — interest one',
-      'PLACEHOLDER — interest two',
-      'PLACEHOLDER — interest three',
-      'PLACEHOLDER — interest four',
+      'Sports — volleyball, soccer',
+      'Games — pokemon battles, sudoku',
     ],
   },
 
@@ -54,43 +52,43 @@ export const CONTENT = {
     description: 'where I have worked',
     entries: [
       {
-        role:   'PLACEHOLDER — Job Title',
-        org:    'PLACEHOLDER — Company',
-        period: '2025 — present',
-        detail: 'PLACEHOLDER — one or two lines on what you did and what came of it.',
+        role:   'Assistant Engineer',
+        org:    'Otis',
+        period: '2025 — 2026',
+        detail: 'Worked with Customers, ServiceTeam, SupplyChain, Sales',
       },
       {
-        role:   'PLACEHOLDER — Earlier Title',
-        org:    'PLACEHOLDER — Earlier Company',
-        period: '2024 — 2025',
-        detail: 'PLACEHOLDER — one or two lines.',
+        role:   'Mechanical Engineering Intern',
+        org:    'Guangzhou Institute of Industrial Intelligence',
+        period: '2023',
+        detail: 'Developed 3D models for USV',
       },
     ],
   },
 
   projects: {
     label: 'projects',
-    description: 'things I have built',
+    description: 'Things I have built',
     // Each entry becomes a NODE in the graph AND a path command:
     //   projects/graph-explorer
     entries: [
       {
+        id:    'p&d',
+        name:  'P&D solver',
+        blurb: 'Automated some gameplay',
+        url:   'https://github.com/kumawaa/P-D_auto',
+      },
+      {
         id:    'graph-explorer',
-        name:  'PLACEHOLDER — Graph Explorer',
-        blurb: 'PLACEHOLDER — one line on what it is and what you used.',
-        url:   'https://example.com',
+        name:  'This website',
+        blurb: 'Vibecoded this',
+        url:   'https://github.com/kumawaa/repo',
       },
       {
-        id:    'project-two',
-        name:  'PLACEHOLDER — Second Project',
-        blurb: 'PLACEHOLDER — one line.',
-        url:   'https://example.com',
-      },
-      {
-        id:    'project-three',
-        name:  'PLACEHOLDER — Third Project',
-        blurb: 'PLACEHOLDER — one line.',
-        url:   null,          // no link yet -- the shell handles this
+        id:    'previous-projects',
+        name:  'Previous Projects',
+        blurb: 'Contains robot arm, delivery robot etc. Have a look!',
+        url:   'https://sites.google.com/berkeley.edu/kumas-portfolio',          // no link yet -- the shell handles this
       },
     ],
   },
@@ -99,12 +97,12 @@ export const CONTENT = {
     label: 'contact',
     description: 'how to reach me',
     body: [
-      'PLACEHOLDER — a line inviting people to get in touch.',
+      'Let\'s get in touch!',
     ],
     links: [
-      { label: 'email',    url: 'mailto:you@example.com' },
-      { label: 'github',   url: 'https://github.com/' },
-      { label: 'linkedin', url: 'https://linkedin.com/in/' },
+      { label: 'email',    url: 'mailto:kuma1002@berkeley.edu' },
+      { label: 'github',   url: 'https://github.com/kumawaa' },
+      { label: 'linkedin', url: 'https://www.linkedin.com/in/hcw-waaa/' },
     ],
   },
 

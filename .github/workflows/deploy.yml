@@ -1,0 +1,46 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # Copy your repo onto GitHub's machine
+      - uses: actions/checkout@v4
+
+      # Install Node 20
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      # Download the packages listed in package.json
+      - run: npm ci
+
+      # Build the site into dist/
+      - run: npm run build
+
+      # Package dist/ so Pages can publish it
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # Publish the packaged site
+      - id: deployment
+        uses: actions/deploy-pages@v4
