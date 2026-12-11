@@ -31,7 +31,7 @@ export const CONTENT = {
     label: 'about',
     description: 'who I am',
     body: [
-      'My name\' Kuma. I like to see things I built work. ',
+      'My name\'s Kuma. I like to see things I built work. ',
     ],
   },
 
